@@ -1,4 +1,4 @@
-# Next.js — Complete Beginner Notes
+# Next.js —
 
 ## 1. What is Next.js?
 
